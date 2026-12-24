@@ -1,6 +1,5 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonCardHeader, IonBadge, IonImg, IonText } from '@ionic/vue';
-import { closeOutline, checkmarkOutline } from 'ionicons/icons';
+import { IonCard, IonCardContent, IonCardHeader, IonBadge, IonText } from '@ionic/vue';
 </script>
 
 <template>
@@ -9,7 +8,7 @@ import { closeOutline, checkmarkOutline } from 'ionicons/icons';
         <ion-badge mode="ios" size="large">1</ion-badge>
      </ion-card-header>
      <ion-card-content class="ion-no-padding ion-padding-horizontal ion-padding-bottom">
-        <ion-img src="https://cdn3d.iconscout.com/3d/premium/thumb/share-document-6953890-5701075.png"></ion-img>
+        <img class="fill-img" src="https://cdn3d.iconscout.com/3d/premium/thumb/share-document-6953890-5701075.png" alt="" loading="lazy" decoding="async" />
         <ion-text>
            <h2>Report <span>Analytics and data</span></h2>
         </ion-text>
@@ -36,7 +35,7 @@ ion-card.card {
     --background: #fff !important;
     --color: var(--ion-color-primary-tint);
   }
-  ion-img {
+  img.fill-img {
     height: 200px;
   }
   h2 {
@@ -52,5 +51,11 @@ ion-card.card {
       font-weight: 400;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

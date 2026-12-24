@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonGrid, IonRow, IonCol, IonImg, IonTitle } from '@ionic/vue';
+import { IonGrid, IonRow, IonCol, IonTitle } from '@ionic/vue';
 </script>
 
 <template>
@@ -10,14 +10,14 @@ import { IonGrid, IonRow, IonCol, IonImg, IonTitle } from '@ionic/vue';
       </ion-col>
     </ion-row>
     <ion-row class="ion-justify-content-start">
-        <ion-img
-          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_11_3__gnxioi70y0q6_large.jpg"></ion-img>
-        <ion-img
-          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_09_2__gndtfbnduhu2_large.jpg"></ion-img>
-        <ion-img
-          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_05_2__f6iui41emma2_large.jpg"></ion-img>
-        <ion-img
-          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_12_2__elwq8z8uma0y_large.jpg"></ion-img>
+        <img class="fill-img"
+          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_11_3__gnxioi70y0q6_large.jpg" alt="" loading="lazy" decoding="async" />
+        <img class="fill-img"
+          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_09_2__gndtfbnduhu2_large.jpg" alt="" loading="lazy" decoding="async" />
+        <img class="fill-img"
+          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_05_2__f6iui41emma2_large.jpg" alt="" loading="lazy" decoding="async" />
+        <img class="fill-img"
+          src="https://www.apple.com/in/app-store/images/overview/chiclets/hero_12_2__elwq8z8uma0y_large.jpg" alt="" loading="lazy" decoding="async" />
     </ion-row>
   </ion-grid>
 </template>
@@ -38,10 +38,16 @@ import { IonGrid, IonRow, IonCol, IonImg, IonTitle } from '@ionic/vue';
     padding: 0 6px;
   }
 
-  ion-img {
+  img.fill-img {
     width: 80px;
     height: 80px;
     margin: 8px;
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

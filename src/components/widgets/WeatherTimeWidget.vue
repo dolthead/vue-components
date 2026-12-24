@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonGrid, IonRow, IonCol, IonIcon, IonLabel, IonImg, IonText } from '@ionic/vue';
+import { IonGrid, IonRow, IonCol, IonIcon, IonLabel, IonText } from '@ionic/vue';
 import { navigateOutline } from 'ionicons/icons';
 </script>
 
@@ -26,15 +26,15 @@ import { navigateOutline } from 'ionicons/icons';
       <ion-row class="w-info">
          <ion-col size="12">
             <ion-label>
-               <ion-img src="https://cdn-icons-png.flaticon.com/128/2011/2011448.png"></ion-img>
+               <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/2011/2011448.png" alt="" loading="lazy" decoding="async" />
                &nbsp;<span>4km/hr</span>
             </ion-label>
             <ion-label>
-               <ion-img src="https://cdn-icons-png.flaticon.com/128/606/606797.png"></ion-img>
+               <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/606/606797.png" alt="" loading="lazy" decoding="async" />
                &nbsp;<span>5%</span>
             </ion-label>
             <ion-label>
-               <ion-img src="https://cdn-icons-png.flaticon.com/128/606/606795.png"></ion-img>
+               <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/606/606795.png" alt="" loading="lazy" decoding="async" />
                &nbsp;<span>7,4h</span>
             </ion-label>
          </ion-col>
@@ -104,7 +104,7 @@ import { navigateOutline } from 'ionicons/icons';
          }
       }
 
-      ion-img {
+      img.fill-img {
          width: 16px;
       }
 
@@ -115,5 +115,11 @@ import { navigateOutline } from 'ionicons/icons';
          margin: 0 2px;
       }
    }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

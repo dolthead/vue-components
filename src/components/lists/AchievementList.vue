@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, IonProgressBar, IonGrid, IonRow, IonCol, IonImg } from '@ionic/vue';
+import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, IonProgressBar, IonGrid, IonRow, IonCol } from '@ionic/vue';
 </script>
 
 <template>
@@ -19,7 +19,7 @@ import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, I
             <ion-grid class="ion-no-padding">
               <ion-row class="a-section ion-no-padding">
                 <ion-col size="3">
-                  <ion-img src="https://cdn-icons-png.flaticon.com/512/744/744970.png"></ion-img>
+                  <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/744/744970.png" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="9">
                   <ion-label><span class="title">Activities</span><span class="sub-title">Participated in all
@@ -30,7 +30,7 @@ import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, I
               </ion-row>
               <ion-row class="a-section ion-no-padding">
                 <ion-col size="3">
-                  <ion-img src="https://cdn-icons-png.flaticon.com/512/3884/3884732.png"></ion-img>
+                  <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/3884/3884732.png" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="9">
                   <ion-label><span class="title">Champion</span><span class="sub-title">Completed all skilled
@@ -41,7 +41,7 @@ import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, I
               </ion-row>
               <ion-row class="a-section ion-no-padding">
                 <ion-col size="3">
-                  <ion-img src="https://cdn-icons-png.flaticon.com/512/610/610333.png"></ion-img>
+                  <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/610/610333.png" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="9">
                   <ion-label><span class="title">Overtime</span><span class="sub-title">Completed all lessons less
@@ -109,7 +109,7 @@ import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, I
       padding-bottom: 0px;
     }
 
-    ion-img {
+    img.fill-img {
       padding: 0px 8px 0px 0;
       margin-right: 8px;
       // background: #f5f5f5;
@@ -159,5 +159,11 @@ import { IonItem, IonLabel, IonCard, IonCardContent, IonCardHeader, IonButton, I
       letter-spacing: 0.8px;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

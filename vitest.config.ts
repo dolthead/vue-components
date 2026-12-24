@@ -1,23 +1,14 @@
-import { mergeConfig } from 'vite';
-import { defineConfig } from 'vitest/config';
-import viteConfig from './vite.config';
-import { fileURLToPath, URL } from "url";
+import { defineConfig, mergeConfig } from 'vitest/config';
+import viteConfig from './vite.config.ts';
 
 export default mergeConfig(viteConfig, defineConfig({
     test: {
-        deps: {
-            inline: [
-                "@ionic/core"
-            ]
+        server: {
+            deps: {
+                inline: ['@ionic/core', '@ionic/vue', 'ionicons'],
+            },
         },
         globals: true,
         environment: 'jsdom',
     },
-    resolve: {
-      alias: {
-        '@ionic/vue/css': fileURLToPath(new URL('./node_modules/@ionic/vue/css', import.meta.url)),
-        '@ionic/vue': fileURLToPath(new URL('./node_modules/@ionic/vue/dist/index.esm.js', import.meta.url))
-      },
-    },
-  },
-));
+}));

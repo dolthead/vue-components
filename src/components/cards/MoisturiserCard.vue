@@ -1,12 +1,12 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonIcon, IonButtons, IonImg, IonText, IonGrid, IonRow, IonCol, IonButton } from '@ionic/vue';
+import { IonCard, IonCardContent, IonIcon, IonButtons, IonText, IonGrid, IonRow, IonCol, IonButton } from '@ionic/vue';
 import { bagOutline } from 'ionicons/icons';
 </script>
 
 <template>
   <ion-card class="card" mode="ios">
      <ion-card-content class="ion-padding">
-        <ion-img src="https://iecommerce.sconn.co.in/assets/images/product-2.png"></ion-img>
+        <img class="fill-img" src="/assets/images/moisturiser.jpg" alt="Moisturiser pump bottle" loading="lazy" decoding="async" />
         <ion-text>
            <h2>Sukin Oil Balancing<span>Facial Moisturiser</span></h2>
         </ion-text>
@@ -38,8 +38,10 @@ ion-card.card {
   max-width: fit-content;
   margin: 0 auto;
 
-  ion-img {
+  img.fill-img {
     height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
   }
   h2 {
     letter-spacing: 1px;
@@ -88,5 +90,11 @@ ion-card.card {
       }
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

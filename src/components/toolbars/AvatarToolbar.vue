@@ -14,7 +14,7 @@ import { menu } from 'ionicons/icons';
             <ion-title class="ion-text-center ion-hide">Title</ion-title>
             <ion-buttons slot="end">
                 <ion-button class="avatar">
-                    <img src="https://iecommerce.sconn.co.in/assets/images/profile-pic.png" />
+                    <img src="/assets/images/profile-pic.jpg" />
                 </ion-button>
             </ion-buttons>
         </ion-toolbar>

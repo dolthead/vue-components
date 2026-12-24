@@ -5,7 +5,7 @@ import { IonCard, IonText, IonRow, IonCol } from '@ionic/vue';
 <template>
   <ion-card class="card" mode="ios">
      <ion-text class="type">Credit Card</ion-text>
-     <img src="https://iecommerce.sconn.co.in/assets/icon/chip.svg" class="card-chip" alt="Card Chip" />
+     <img src="/assets/payment/chip.svg" class="card-chip" alt="Card Chip" />
      <ion-row class="ion-margin-bottom">
         <ion-col size="3">
            <ion-text class="number">4875</ion-text>
@@ -41,7 +41,7 @@ import { IonCard, IonText, IonRow, IonCol } from '@ionic/vue';
            </ion-text>
         </ion-col>
         <ion-col size="3" class="ion-text-end ion-float-right">
-           <img src="https://iecommerce.sconn.co.in/assets/icon/mastercard.svg" class="card-type" alt="Card Type" />
+           <img src="/assets/payment/mastercard.svg" class="card-type" alt="Card Type" />
         </ion-col>
      </ion-row>
   </ion-card>

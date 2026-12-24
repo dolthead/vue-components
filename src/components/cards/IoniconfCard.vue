@@ -1,12 +1,12 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonIcon, IonImg, IonGrid, IonRow, IonCol, IonButton, IonLabel, IonCardHeader } from '@ionic/vue';
+import { IonCard, IonCardContent, IonIcon, IonGrid, IonRow, IonCol, IonButton, IonLabel, IonCardHeader } from '@ionic/vue';
 import { arrowForwardOutline } from 'ionicons/icons';
 </script>
 
 <template>
   <ion-card class="card">
      <ion-card-header class="ion-no-padding">
-        <ion-img src="https://ionic.io/blog/wp-content/uploads/2022/05/ioniconf-blog-hero.png"></ion-img>
+        <img class="fill-img" src="https://ionic.io/blog/wp-content/uploads/2022/05/ioniconf-blog-hero.png" alt="" loading="lazy" decoding="async" />
      </ion-card-header>
      <ion-card-content class="ion-padding">
         <ion-grid class="ion-no-padding">
@@ -64,10 +64,10 @@ ion-card.card {
     background-color: #f4f5f8 !important;
   }
 
-  ion-img::part(image) {
+  img.fill-img {
     border-radius: 0px;
   }
-  ion-img {
+  img.fill-img {
     width: 100% !important;
     max-width: 100% !important;
     height: 180px;
@@ -169,5 +169,11 @@ ion-card.card {
       }
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

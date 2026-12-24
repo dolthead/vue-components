@@ -1,12 +1,12 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonCardHeader, IonItem, IonLabel, IonImg, IonText, IonAvatar } from '@ionic/vue';
+import { IonCard, IonCardContent, IonCardHeader, IonItem, IonLabel, IonText, IonAvatar } from '@ionic/vue';
 </script>
 
 <template>
   <ion-card class="blog">
     <ion-card-header>
-      <ion-img
-        src="https://images.pexels.com/photos/459600/pexels-photo-459600.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"></ion-img>
+      <img class="fill-img"
+        src="https://images.pexels.com/photos/459600/pexels-photo-459600.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" loading="lazy" decoding="async" />
     </ion-card-header>
     <ion-card-content>
       <ion-text class="title">
@@ -36,11 +36,11 @@ ion-card.blog {
     background-color: #ededed !important;
   }
 
-  ion-img::part(image) {
+  img.fill-img {
     border-radius: 16px;
   }
 
-  ion-img {
+  img.fill-img {
     width: 100% !important;
     max-width: 100% !important;
     height: 180px;
@@ -78,5 +78,11 @@ ion-card.blog {
       font-weight: 600;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

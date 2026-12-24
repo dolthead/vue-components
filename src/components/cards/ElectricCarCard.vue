@@ -184,7 +184,6 @@ ion-card {
           border: 4px solid rgb(255 213 52 / 20%);
           border-radius: 50px !important;
 
-          ion-img,
           ion-icon {
             width: 45%;
           }

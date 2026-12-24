@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
+import { IonGrid, IonRow, IonCol, IonLabel } from '@ionic/vue';
 </script>
 
 <template>
@@ -10,7 +10,7 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
           <ion-label>
             <span class="title ion-hide">Title</span>
             <span class="sub-title">Save part of your recent deposits</span>
-            <ion-img src="https://cdn-icons-png.flaticon.com/512/4315/4315012.png"></ion-img>
+            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/4315/4315012.png" alt="" loading="lazy" decoding="async" />
           </ion-label>
         </div>
       </ion-col>
@@ -19,7 +19,7 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
           <ion-label>
             <span class="title ion-hide">Title</span>
             <span class="sub-title">Health Insurance</span>
-            <ion-img src="https://cdn-icons-png.flaticon.com/128/5935/5935895.png"></ion-img>
+            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/5935/5935895.png" alt="" loading="lazy" decoding="async" />
           </ion-label>
         </div>
       </ion-col>
@@ -28,7 +28,7 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
           <ion-label>
             <span class="title ion-hide">Title</span>
             <span class="sub-title">Property Insurance</span>
-            <ion-img src="https://cdn-icons-png.flaticon.com/512/4985/4985859.png"></ion-img>
+            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/4985/4985859.png" alt="" loading="lazy" decoding="async" />
           </ion-label>
         </div>
       </ion-col>
@@ -37,7 +37,7 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
           <ion-label>
             <span class="title ion-hide">Title</span>
             <span class="sub-title">Travel Insurance</span>
-            <ion-img src="https://cdn-icons-png.flaticon.com/512/3169/3169063.png"></ion-img>
+            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/3169/3169063.png" alt="" loading="lazy" decoding="async" />
           </ion-label>
         </div>
       </ion-col>
@@ -99,7 +99,7 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
       }
     }
 
-    ion-img {
+    img.fill-img {
       width: 55px;
       float: right;
       margin: 16px 0;
@@ -107,5 +107,11 @@ import { IonGrid, IonRow, IonCol, IonImg, IonLabel } from '@ionic/vue';
       bottom: 0;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

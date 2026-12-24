@@ -1,5 +1,5 @@
 # vue-components
- Vue 3 Ionic 8 vite ui components
+ Vue 3 Ionic 9 vite ui components
 
 > `npm i`
 > 

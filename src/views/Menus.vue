@@ -18,7 +18,7 @@ const sections = ['Avatar Menu', 'Logo Menu'];
     <ion-content>
 
       <ion-list>
-        <ion-item v-for="section in sections" :detail="true" :router-link="`/${section.replaceAll(' ', '')}`" button>
+        <ion-item v-for="section in sections" :key="section" :detail="true" :router-link="`/${section.replaceAll(' ', '')}`" button>
           <ion-label>{{ section }}</ion-label>
           <copy-button :path="`menus/${section.replaceAll(' ', '')}`"></copy-button>
         </ion-item>

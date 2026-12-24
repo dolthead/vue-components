@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { IonBackButton, IonPage, IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonButton, IonImg, IonIcon, IonBadge, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonText } from '@ionic/vue';
+import { IonBackButton, IonPage, IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonButton, IonIcon, IonBadge, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonText } from '@ionic/vue';
 import { searchOutline, bagOutline } from 'ionicons/icons';
 import { Swiper, SwiperSlide } from 'swiper/vue';
 import 'swiper/css';
@@ -40,8 +40,8 @@ import 'swiper/css';
                                     <div class="card">
                                         <ion-card class="ion-no-margin">
                                             <ion-card-header class="ion-no-padding">
-                                                <ion-img
-                                                    src="https://images.pexels.com/photos/2079249/pexels-photo-2079249.jpeg?auto=compress&cs=tinysrgb&w=600"></ion-img>
+                                                <img class="fill-img"
+                                                    src="https://images.pexels.com/photos/2079249/pexels-photo-2079249.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" loading="lazy" decoding="async" />
                                             </ion-card-header>
                                             <ion-card-content>
                                                 <ion-text>
@@ -55,8 +55,8 @@ import 'swiper/css';
                                     <div class="card">
                                         <ion-card class="ion-no-margin">
                                             <ion-card-header class="ion-no-padding">
-                                                <ion-img
-                                                    src="https://i.pinimg.com/564x/54/db/15/54db153eb059008c17a8a479810d3dc2.jpg"></ion-img>
+                                                <img class="fill-img"
+                                                    src="https://i.pinimg.com/564x/54/db/15/54db153eb059008c17a8a479810d3dc2.jpg" alt="" loading="lazy" decoding="async" />
                                             </ion-card-header>
                                             <ion-card-content>
                                                 <ion-text>
@@ -70,8 +70,8 @@ import 'swiper/css';
                                     <div class="card">
                                         <ion-card class="ion-no-margin">
                                             <ion-card-header class="ion-no-padding">
-                                                <ion-img
-                                                    src="https://i.pinimg.com/564x/44/1d/52/441d52c012eabeacfdd52c72072bbc5e.jpg"></ion-img>
+                                                <img class="fill-img"
+                                                    src="https://i.pinimg.com/564x/44/1d/52/441d52c012eabeacfdd52c72072bbc5e.jpg" alt="" loading="lazy" decoding="async" />
                                             </ion-card-header>
                                             <ion-card-content>
                                                 <ion-text>
@@ -90,35 +90,35 @@ import 'swiper/css';
                                 <li>
                                     <a>
                                         <!-- <ion-icon slot="start" :icon="sunnyOutline"></ion-icon> -->
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/6346/6346294.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/6346/6346294.png" alt="" loading="lazy" decoding="async" />
                                         <span>Light</span>
                                     </a>
                                 </li>
                                 <li>
                                     <a>
                                         <!-- <ion-icon slot="start" :icon="sunnyOutline"></ion-icon> -->
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/1698/1698669.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/1698/1698669.png" alt="" loading="lazy" decoding="async" />
                                         <span>Sofa</span>
                                     </a>
                                 </li>
                                 <li>
                                     <a>
                                         <!-- <ion-icon slot="start" :icon="sunnyOutline"></ion-icon> -->
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/8172/8172688.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/8172/8172688.png" alt="" loading="lazy" decoding="async" />
                                         <span>Kitchen</span>
                                     </a>
                                 </li>
                                 <li>
                                     <a>
                                         <!-- <ion-icon slot="start" :icon="sunnyOutline"></ion-icon> -->
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/6798/6798294.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/6798/6798294.png" alt="" loading="lazy" decoding="async" />
                                         <span>Storage</span>
                                     </a>
                                 </li>
                                 <li>
                                     <a>
                                         <!-- <ion-icon slot="start" :icon="bedOutline"></ion-icon> -->
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/4682/4682364.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/4682/4682364.png" alt="" loading="lazy" decoding="async" />
                                         <span>Bed</span>
                                     </a>
                                 </li>
@@ -137,7 +137,7 @@ import 'swiper/css';
                             <div class="product">
                                 <ion-card class="card" mode="ios">
                                     <ion-card-content class="ion-no-padding ion-padding-horizontal ion-padding-bottom">
-                                        <ion-img src="https://i.ibb.co/rd7Tz6V/table-lamp-Background-Removed.png"></ion-img>
+                                        <img class="fill-img" src="https://i.ibb.co/rd7Tz6V/table-lamp-Background-Removed.png" alt="" loading="lazy" decoding="async" />
                                         <ion-text>
                                             <h2>Table Lamp <span>light - 29 products</span></h2>
                                         </ion-text>
@@ -149,7 +149,7 @@ import 'swiper/css';
                             <div class="product">
                                 <ion-card class="card" mode="ios">
                                     <ion-card-content class="ion-no-padding ion-padding-horizontal ion-padding-bottom">
-                                        <ion-img src="https://i.ibb.co/FKcQrkp/pngwing-com-1.png"></ion-img>
+                                        <img class="fill-img" src="https://i.ibb.co/FKcQrkp/pngwing-com-1.png" alt="" loading="lazy" decoding="async" />
                                         <ion-text>
                                             <h2>Accent Chair<span>110 products</span></h2>
                                         </ion-text>
@@ -161,7 +161,7 @@ import 'swiper/css';
                             <div class="product">
                                 <ion-card class="card" mode="ios">
                                     <ion-card-content class="ion-no-padding ion-padding-horizontal ion-padding-bottom">
-                                        <ion-img src="https://i.ibb.co/99vQFNJ/pngwing-com-2.png"></ion-img>
+                                        <img class="fill-img" src="https://i.ibb.co/99vQFNJ/pngwing-com-2.png" alt="" loading="lazy" decoding="async" />
                                         <ion-text>
                                             <h2>loungue Chair<span>Furniture - 5 products</span></h2>
                                         </ion-text>
@@ -173,7 +173,7 @@ import 'swiper/css';
                             <div class="product">
                                 <ion-card class="card" mode="ios">
                                     <ion-card-content class="ion-no-padding ion-padding-horizontal ion-padding-bottom">
-                                        <ion-img src="https://i.ibb.co/K997BFZ/pngwing-com-4.png"></ion-img>
+                                        <img class="fill-img" src="https://i.ibb.co/K997BFZ/pngwing-com-4.png" alt="" loading="lazy" decoding="async" />
                                         <ion-text>
                                             <h2>Tripod Street light lamp<span>Light - 13 products</span></h2>
                                         </ion-text>
@@ -269,7 +269,7 @@ ion-header {
             background: transparent !important;
             width: 260px;
 
-            ion-img {
+            img.fill-img {
                 height: 300px;
                 object-fit: cover;
                 width: 100%;
@@ -336,7 +336,7 @@ ion-header {
                     width: 30px;
                 }
 
-                ion-img {
+                img.fill-img {
                     background: #f4f5f8;
                     color: #222428;
                     padding: 8px;
@@ -384,7 +384,7 @@ ion-header {
                 padding-bottom: 8px;
                 margin-bottom: 8px;
 
-                ion-img {
+                img.fill-img {
                     height: 100px;
                     margin: 16px 0;
                 }
@@ -411,5 +411,11 @@ ion-header {
 
         }
     }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonPage, IonContent, IonHeader, IonToolbar, IonSplitPane, IonButtons, IonTitle, IonList, IonItem, IonLabel, IonButton, IonMenu, IonMenuButton, IonFooter, IonGrid, IonCol, IonRow, IonImg, IonIcon } from '@ionic/vue';
+import { IonPage, IonContent, IonHeader, IonToolbar, IonSplitPane, IonButtons, IonTitle, IonList, IonItem, IonLabel, IonButton, IonMenu, IonMenuButton, IonFooter, IonGrid, IonCol, IonRow, IonIcon } from '@ionic/vue';
 import { caretBack } from 'ionicons/icons';
 </script>
 
@@ -14,7 +14,7 @@ import { caretBack } from 'ionicons/icons';
             <ion-content class="menu">
                 <ion-list lines="none">
                     <ion-item class="ion-margin-vertical">
-                        <ion-img class="" src="https://cdn-icons-png.flaticon.com/512/732/732242.png"></ion-img>
+                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/732/732242.png" alt="" loading="lazy" decoding="async" />
                     </ion-item>
                     <ion-item :detail="true">
                         <ion-label>About</ion-label>
@@ -46,16 +46,16 @@ import { caretBack } from 'ionicons/icons';
                 <ion-grid class="ion-hide">
                     <ion-row class="ion-justify-content-around">
                         <ion-col size="auto" class="">
-                            <ion-img src="https://cdn-icons-png.flaticon.com/512/3128/3128304.png"></ion-img>
+                            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/3128/3128304.png" alt="" loading="lazy" decoding="async" />
                         </ion-col>
                         <ion-col size="auto">
-                            <ion-img src="https://cdn-icons-png.flaticon.com/512/4923/4923005.png"></ion-img>
+                            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/4923/4923005.png" alt="" loading="lazy" decoding="async" />
                         </ion-col>
                         <ion-col size="auto">
-                            <ion-img src="https://cdn-icons-png.flaticon.com/512/4926/4926492.png"></ion-img>
+                            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/4926/4926492.png" alt="" loading="lazy" decoding="async" />
                         </ion-col>
                         <ion-col size="auto">
-                            <ion-img src="https://cdn-icons-png.flaticon.com/512/2111/2111748.png"></ion-img>
+                            <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/2111/2111748.png" alt="" loading="lazy" decoding="async" />
                         </ion-col>
                     </ion-row>
                 </ion-grid>
@@ -85,7 +85,7 @@ import { caretBack } from 'ionicons/icons';
 <style lang="scss" scoped>
 ion-menu {
     ion-content.menu {
-        ion-img {
+        img.fill-img {
             width: 32px !important;
             transform: rotate(140deg);
         }
@@ -96,7 +96,7 @@ ion-menu {
     }
 
     ion-footer {
-        ion-img {
+        img.fill-img {
             width: 32px !important;
         }
 
@@ -104,5 +104,11 @@ ion-menu {
             letter-spacing: 1px;
         }
     }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

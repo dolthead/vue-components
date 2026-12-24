@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonRouterOutlet, IonPage, IonLabel, IonIcon, IonTabs, IonTabBar, IonTabButton, IonFab, IonFabButton, IonImg } from '@ionic/vue';
+import { IonRouterOutlet, IonPage, IonLabel, IonIcon, IonTabs, IonTabBar, IonTabButton, IonFab, IonFabButton } from '@ionic/vue';
 import { walletOutline, pieChartOutline, barChartOutline, gridOutline } from 'ionicons/icons';
 </script>
 
@@ -29,7 +29,7 @@ import { walletOutline, pieChartOutline, barChartOutline, gridOutline } from 'io
         </ion-tabs>
         <ion-fab vertical="bottom" horizontal="center" slot="fixed">
             <ion-fab-button>
-                <ion-img src="../../assets/icon/swap.png"></ion-img>
+                <img class="fill-img" src="/assets/icon/swap.png" alt="" loading="lazy" decoding="async" />
             </ion-fab-button>
         </ion-fab>
     </ion-page>
@@ -91,9 +91,15 @@ ion-fab {
         box-shadow: rgb(127 104 227 / 50%) 1px 12px 25px;
         border-radius: 50px;
 
-        ion-img {
+        img.fill-img {
             width: 50%;
         }
     }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

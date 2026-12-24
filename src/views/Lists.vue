@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonButton, IonIcon, IonAccordion, IonAccordionGroup, IonContent, IonPage, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonLabel, modalController } from '@ionic/vue';
+import { IonButton, IonIcon, IonAccordion, IonAccordionGroup, IonContent, IonPage, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonItem, IonLabel } from '@ionic/vue';
 import CopyButton from '@/components/CopyButton.vue';
 import { ref } from 'vue';
 import { eye, eyeOff } from 'ionicons/icons';

@@ -78,18 +78,6 @@ ion-card.blog {
     }
   }
 
-  ion-img::part(image) {
-    border-radius: 0px;
-  }
-
-  ion-img {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 180px;
-    max-height: 180px;
-    object-fit: cover;
-  }
-
   ion-item {
     background: #f4f5f8 !important;
     --background: #f4f5f8 !important;

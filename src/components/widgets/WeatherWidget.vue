@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonGrid, IonRow, IonCol, IonIcon, IonLabel, IonImg } from '@ionic/vue';
+import { IonGrid, IonRow, IonCol, IonIcon, IonLabel } from '@ionic/vue';
 import { navigate } from 'ionicons/icons';
 </script>
 
@@ -8,7 +8,7 @@ import { navigate } from 'ionicons/icons';
       <ion-row class="widget ion-align-items-center">
          <ion-col size="12" class="ion-padding">
             <div class="weather-img">
-               <ion-img src="https://cdn-icons-png.flaticon.com/128/4064/4064390.png"></ion-img>
+               <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/4064/4064390.png" alt="" loading="lazy" decoding="async" />
             </div>
             <ion-label class="">
                <span class="temp">12°C</span>
@@ -39,7 +39,7 @@ import { navigate } from 'ionicons/icons';
       display: flex;
       justify-content: center;
 
-      ion-img {
+      img.fill-img {
          width: 80%;
       }
    }
@@ -96,4 +96,11 @@ import { navigate } from 'ionicons/icons';
          font-size: 22px;
       }
    }
-}</style>
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+}
+</style>

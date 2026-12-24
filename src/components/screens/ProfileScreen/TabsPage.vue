@@ -91,7 +91,7 @@ ion-tabs {
                     display: flex;
                     justify-content: center;
                     align-items: center;
-                    font-size: 1.2rem;
+                    font-size: 0.9rem;
 
                     span {
                         display: block;

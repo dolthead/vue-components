@@ -6,16 +6,12 @@ const copySource = async (path: string) => {
     const fullPath = `https://raw.githubusercontent.com/dolthead/vue-components/main/src/components/${path}.vue`;
     navigator.clipboard
         .write([new ClipboardItem({
-                "text/plain": new Promise(async (resolve, reject) => {
-                    try {
-                        const response = await fetch(fullPath);
-                        const source: BlobPart = `// ${path}.vue\n// ${fullPath}\n// from https://ionic-vue-components.web.app/\n\n` 
-                            + await response.text();
-                        resolve(new Blob([source], { type: "text/plain" }));
-                    } catch (err) {
-                        reject(err);
-                    }
-                }),
+                "text/plain": (async () => {
+                    const response = await fetch(fullPath);
+                    const source: BlobPart = `// ${path}.vue\n// ${fullPath}\n// from https://ionic-vue-components.web.app/\n\n` 
+                        + await response.text();
+                    return new Blob([source], { type: "text/plain" });
+                })(),
             })
         ])
         .then(showCopiedToast, error => showErrorToast(error))

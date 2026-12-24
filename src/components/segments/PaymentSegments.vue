@@ -9,16 +9,16 @@
     <div id="container">
         <ion-segment v-model="segment" color="primary" mode="md">
             <ion-segment-button value="1">
-                <img src="https://iecommerce.sconn.co.in/assets/icon/mastercard.svg" class="mastercard" alt="mastercard" />
+                <img src="/assets/payment/mastercard.svg" class="mastercard" alt="mastercard" />
             </ion-segment-button>
             <ion-segment-button value="2">
-                <img src="https://iecommerce.sconn.co.in/assets/icon/amazon.svg" alt="amazon" />
+                <img src="/assets/payment/amazon.svg" alt="amazon" />
             </ion-segment-button>
             <ion-segment-button value="3">
-                <img src="https://iecommerce.sconn.co.in/assets/icon/google.svg" alt="google" />
+                <img src="/assets/payment/google.svg" alt="google" />
             </ion-segment-button>
             <ion-segment-button value="4">
-                <img src="https://iecommerce.sconn.co.in/assets/icon/paypal.svg" alt="paypal" />
+                <img src="/assets/payment/paypal.svg" alt="paypal" />
             </ion-segment-button>
         </ion-segment>
         <ion-card v-show="segment === '1'" class="ion-no-margin ion-padding-bottom" mode="ios">
@@ -34,8 +34,8 @@
                                     <ion-item lines="none" class="ion-no-padding">
                                         <ion-radio value="visa" mode="md" aria-label="Visa Card">
                                             <div class="accounts">
-                                                <img src="https://iecommerce.sconn.co.in/assets/icon/visa-boxed.svg">
-                                                <ion-text class="">Visa
+                                                <img src="/assets/payment/visa-boxed.svg">
+                                                <ion-text class="ion-padding-start">Visa
                                                     <span class="d-block fs-xxs fw-bold">Debit <i>****</i> 1795</span>
                                                 </ion-text>
                                             </div>
@@ -44,8 +44,8 @@
                                     <ion-item lines="none" class="ion-no-padding">
                                         <ion-radio value="master" mode="md" aria-label="Mastercard">
                                             <div class="accounts">
-                                                <img src="https://iecommerce.sconn.co.in/assets/icon/mastercard-boxed.svg">
-                                                <ion-text class="">Mastercard
+                                                <img src="/assets/payment/mastercard-boxed.svg">
+                                                <ion-text class="ion-padding-start">Mastercard
                                                     <span class="d-block fs-xxs fw-bold">Credit <i>****</i> 1985</span>
                                                 </ion-text>
                                             </div>
@@ -123,8 +123,8 @@
                                     <ion-item lines="none" class="ion-no-padding">
                                         <ion-radio value="visa" mode="md" aria-label="Visa Card">
                                             <div class="accounts">
-                                                <img src="https://iecommerce.sconn.co.in/assets/icon/visa-boxed.svg">
-                                                <ion-text class="">Visa
+                                                <img src="/assets/payment/visa-boxed.svg">
+                                                <ion-text class="ion-padding-start">Visa
                                                     <span class="d-block fs-xxs fw-bold">Debit <i>****</i> 1795</span>
                                                 </ion-text>
                                             </div>
@@ -133,8 +133,8 @@
                                     <ion-item lines="none" class="ion-no-padding">
                                         <ion-radio value="master" mode="md" aria-label="Mastercard">
                                             <div class="accounts">
-                                                <img src="https://iecommerce.sconn.co.in/assets/icon/mastercard-boxed.svg">
-                                                <ion-text class="">Mastercard
+                                                <img src="/assets/payment/mastercard-boxed.svg">
+                                                <ion-text class="ion-padding-start">Mastercard
                                                     <span class="d-block fs-xxs fw-bold">Credit <i>****</i> 1985</span>
                                                 </ion-text>
                                             </div>

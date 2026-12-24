@@ -1,2 +1,14 @@
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  '@parcel/watcher': false
+  core-js: false
+  cypress: true
+  esbuild: true
+  sharp: true
+  vue-router: false
+
+# Force patched versions where the direct dependency has not caught up (pnpm audit).
+overrides:
+  'glob@11': ^14.0.9
+  'glob@13': ^14.0.9
+  'minimatch@10': ^11.0.22
+  '@capacitor/assets>node-html-parser': ^9.0.23

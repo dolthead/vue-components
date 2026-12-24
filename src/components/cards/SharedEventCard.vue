@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonAvatar, IonImg, IonRow, IonCol, IonLabel, IonItem, IonAccordion, IonAccordionGroup, IonButton, IonIcon } from '@ionic/vue';
+import { IonCard, IonCardContent, IonAvatar, IonRow, IonCol, IonLabel, IonItem, IonAccordion, IonAccordionGroup, IonButton, IonIcon } from '@ionic/vue';
 import { heartOutline, shareOutline, chatbubbleOutline, thumbsUpOutline } from 'ionicons/icons';
 import { ref } from 'vue';
 
@@ -22,7 +22,7 @@ const accord = ref('first');
               </ion-item>
               <div slot="content">
                  <div class="event-details">
-                    <ion-img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=812&q=80"></ion-img>
+                    <img class="fill-img" src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=812&q=80" alt="" loading="lazy" decoding="async" />
                     <div class="calendar">
                        <div class="day">25</div>
                        <div class="month">May</div>
@@ -146,10 +146,10 @@ ion-card.blog {
     .event-details {
       position: relative;
 
-      ion-img::part(image) {
+      img.fill-img {
         border-radius: 0px;
       }
-      ion-img {
+      img.fill-img {
         width: 100% !important;
         max-width: 100% !important;
         height: 180px;
@@ -251,5 +251,11 @@ ion-card.blog {
       color: #ebebeb;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

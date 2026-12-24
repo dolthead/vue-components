@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { IonAvatar, IonPage, IonContent, IonButton, IonImg, IonIcon, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonText, IonItem, IonLabel, IonSegment, IonSegmentButton } from '@ionic/vue';
+import { IonAvatar, IonPage, IonContent, IonButton, IonIcon, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonText, IonItem, IonLabel, IonSegment, IonSegmentButton } from '@ionic/vue';
 import { chevronBackOutline, heartOutline, arrowForwardOutline, starSharp, starOutline } from 'ionicons/icons';
 
 let segment = '1';
@@ -27,9 +27,9 @@ let segment = '1';
                             </ion-row>
                             <ion-row>
                                 <ion-col size="12">
-                                    <ion-img
+                                    <img
                                         src="https://images.unsplash.com/photo-1479030160180-b1860951d696?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
-                                        class="bg-img" alt="Post Image"></ion-img>
+                                        class="bg-img fill-img" alt="Post Image" loading="lazy" decoding="async" />
                                     <div class="bg-img-details">
                                         <ion-item lines="none" class="ion-no-margin ion-no-padding">
                                             <a class="custom-btn">
@@ -577,5 +577,11 @@ let segment = '1';
             }
         }
     }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

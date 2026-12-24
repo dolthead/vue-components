@@ -1,13 +1,12 @@
 <script lang="ts" setup>
-import { IonAccordion, IonAccordionGroup, IonItem, IonLabel, IonCard, IonCardHeader, IonImg, IonCardContent, IonAvatar } from '@ionic/vue';
-import { arrowForwardOutline } from 'ionicons/icons';
+import { IonAccordion, IonAccordionGroup, IonItem, IonLabel, IonCard, IonCardHeader, IonCardContent, IonAvatar } from '@ionic/vue';
 </script>
 
 <template>
   <ion-card class="blog">
     <ion-card-header class="ion-no-padding">
-      <ion-img
-        src="https://images.pexels.com/photos/3761267/pexels-photo-3761267.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"></ion-img>
+      <img class="fill-img"
+        src="https://images.pexels.com/photos/3761267/pexels-photo-3761267.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" loading="lazy" decoding="async" />
     </ion-card-header>
     <ion-card-content class="ion-no-padding">
       <ion-accordion-group class="">
@@ -46,11 +45,11 @@ ion-card.blog {
     background-color: #f4f5f8 !important;
   }
 
-  ion-img::part(image) {
+  img.fill-img {
     border-radius: 0px;
   }
 
-  ion-img {
+  img.fill-img {
     width: 100% !important;
     max-width: 100% !important;
     height: 180px;
@@ -100,5 +99,11 @@ ion-card.blog {
       letter-spacing: 1px;
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

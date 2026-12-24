@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonCard, IonCardContent, IonIcon, IonButton, IonCardHeader, IonCardTitle, IonImg } from '@ionic/vue';
+import { IonCard, IonCardContent, IonIcon, IonButton, IonCardHeader, IonCardTitle } from '@ionic/vue';
 import { add } from 'ionicons/icons';
 </script>
 
@@ -10,7 +10,7 @@ import { add } from 'ionicons/icons';
       <div class="price"><i class="currency">$</i>89<i class="penny">.99</i></div>
     </ion-card-header>
     <ion-card-content class="ion-margin-bottom">
-      <ion-img src="/assets/wingchair.png"></ion-img>
+      <img class="fill-img" src="/assets/wingchair.png" alt="" loading="lazy" decoding="async" />
     </ion-card-content>
     <div class="cart">
       <ion-button>
@@ -86,5 +86,11 @@ import { add } from 'ionicons/icons';
       }
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

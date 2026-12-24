@@ -41,7 +41,7 @@
           </p>
           <br>
           <p>
-            ✅ Updated to Ionic 8.7, Vue 3.5, Capacitor 8, and Vite 7.3 on 4 Jan 2026.
+            ✅ Updated to Ionic 9.1, Vue 3.5, Capacitor 9, and Vite 8.4 on 24 Dec 2026.
           </p>
           <br>
         <ion-button fill="outline" href="https://github.com/dolthead/vue-components/tree/main/src/components">
@@ -61,7 +61,7 @@
           <ion-item>
             <strong>Component Demos</strong>
           </ion-item>
-          <ion-item v-for="section in sections" :detail="true" :router-link="`/${ section }`" button>
+          <ion-item v-for="section in sections" :key="section" :detail="true" :router-link="`/${ section }`" button>
             <ion-label>{{ section }}</ion-label>
           </ion-item>
         </ion-list>

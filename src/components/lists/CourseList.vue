@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonItem, IonLabel, IonCard, IonCardContent, IonGrid, IonRow, IonCol, IonButton, IonCardHeader, IonImg, IonProgressBar, IonIcon } from '@ionic/vue';
+import { IonItem, IonLabel, IonCard, IonCardContent, IonGrid, IonRow, IonCol, IonButton, IonCardHeader, IonProgressBar, IonIcon } from '@ionic/vue';
 import { play } from 'ionicons/icons';
 </script>
 
@@ -22,8 +22,8 @@ import { play } from 'ionicons/icons';
             <ion-grid class="ion-no-padding">
               <ion-row class="a-section ion-no-padding ion-align-items-center">
                 <ion-col size="4">
-                  <ion-img
-                    src="https://images.pexels.com/photos/1264210/pexels-photo-1264210.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"></ion-img>
+                  <img class="fill-img"
+                    src="https://images.pexels.com/photos/1264210/pexels-photo-1264210.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="6">
                   <ion-label><span class="title">Photography</span></ion-label>
@@ -38,8 +38,8 @@ import { play } from 'ionicons/icons';
               </ion-row>
               <ion-row class="a-section ion-no-padding ion-align-items-center">
                 <ion-col size="4">
-                  <ion-img
-                    src="https://images.unsplash.com/photo-1551721434-8b94ddff0e6d?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8OXx8bW9iaWxlJTIwYXBwJTIwZGVzaWdufGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=500&q=60"></ion-img>
+                  <img class="fill-img"
+                    src="https://images.unsplash.com/photo-1551721434-8b94ddff0e6d?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8OXx8bW9iaWxlJTIwYXBwJTIwZGVzaWdufGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="6">
                   <ion-label><span class="title">UI/UX Design</span></ion-label>
@@ -54,8 +54,8 @@ import { play } from 'ionicons/icons';
               </ion-row>
               <ion-row class="a-section ion-no-padding ion-align-items-center">
                 <ion-col size="4">
-                  <ion-img
-                    src="https://images.pexels.com/photos/1784578/pexels-photo-1784578.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"></ion-img>
+                  <img class="fill-img"
+                    src="https://images.pexels.com/photos/1784578/pexels-photo-1784578.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" loading="lazy" decoding="async" />
                 </ion-col>
                 <ion-col size="6">
                   <ion-label><span class="title">Animation</span></ion-label>
@@ -136,7 +136,7 @@ import { play } from 'ionicons/icons';
       padding-bottom: 0px;
     }
 
-    ion-img {
+    img.fill-img {
       padding: 0px 8px 0px 0;
       margin-right: 8px;
       width: 100%;
@@ -144,7 +144,7 @@ import { play } from 'ionicons/icons';
       object-fit: cover;
     }
 
-    ion-img::part(image) {
+    img.fill-img {
       border-radius: 4px;
     }
 
@@ -204,5 +204,11 @@ import { play } from 'ionicons/icons';
       }
     }
   }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

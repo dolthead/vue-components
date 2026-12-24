@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonRouterOutlet, IonPage, IonLabel, IonIcon, IonTabs, IonTabBar, IonTabButton, IonFab, IonFabButton, IonImg } from '@ionic/vue';
+import { IonRouterOutlet, IonPage, IonLabel, IonIcon, IonTabs, IonTabBar, IonTabButton } from '@ionic/vue';
 import { home, homeOutline, compass, compassOutline, cube, cubeOutline, person, personOutline } from 'ionicons/icons';
 
 let current_tab = 'tab1';

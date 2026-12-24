@@ -18,7 +18,7 @@ const sections = ['FinTech Screen', 'Feeds & Profile Screens', 'Home Screen', 'T
     <ion-content>
 
       <ion-list>
-        <ion-item v-for="section in sections" :detail="true" :router-link="`/${section.replace(/[\s&]/g, '')}`" button>
+        <ion-item v-for="section in sections" :key="section" :detail="true" :router-link="`/${section.replace(/[\s&]/g, '')}`" button>
           <ion-label>{{ section }}</ion-label>
           <copy-button :path="`screens/${section.replaceAll(' ', '')}`"></copy-button>
         </ion-item>

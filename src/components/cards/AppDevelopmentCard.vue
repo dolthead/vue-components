@@ -66,9 +66,6 @@ ion-card.blog {
       margin-right: 12px;
     }
 
-    ion-img::part(image) {
-      border-radius: 8px;
-    }
   }
 
   ion-item {

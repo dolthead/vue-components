@@ -70,11 +70,11 @@ ion-tab-bar {
                 display: flex;
                 justify-items: center;
                 align-items: center;
-                font-size: 1.1rem;
+                font-size: 0.9rem;
 
                 span {
                     display: block;
-                    font-size: 1rem;
+                    font-size: 0.8rem;
                     overflow-x: hidden;
                     text-overflow: ellipsis;
                 }

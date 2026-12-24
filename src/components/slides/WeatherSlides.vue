@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonGrid, IonRow, IonCol, IonLabel, IonImg, IonIcon } from '@ionic/vue';
+import { IonGrid, IonRow, IonCol, IonLabel, IonIcon } from '@ionic/vue';
 import { navigate } from 'ionicons/icons';
 import { Swiper, SwiperSlide } from 'swiper/vue';
 import 'swiper/css';
@@ -21,7 +21,7 @@ import 'swiper/css';
                             <div class="widget ion-align-items-center day">
                                 <div class="ion-padding">
                                     <div class="weather-img">
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/128/6974/6974833.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/128/6974/6974833.png" alt="" loading="lazy" decoding="async" />
                                     </div>
                                     <ion-label>
                                         <span class="temp">15°C</span>
@@ -38,7 +38,7 @@ import 'swiper/css';
                             <div class="widget ion-align-items-center night">
                                 <div class="ion-padding">
                                     <div class="weather-img">
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/1684/1684371.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/1684/1684371.png" alt="" loading="lazy" decoding="async" />
                                     </div>
                                     <ion-label>
                                         <span class="temp">24°C</span>
@@ -55,7 +55,7 @@ import 'swiper/css';
                             <div class="widget ion-align-items-center day">
                                 <div class="ion-padding">
                                     <div class="weather-img">
-                                        <ion-img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png"></ion-img>
+                                        <img class="fill-img" src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" alt="" loading="lazy" decoding="async" />
                                     </div>
                                     <ion-label>
                                         <span class="temp">7°C</span>
@@ -126,7 +126,7 @@ import 'swiper/css';
                 display: flex;
                 justify-content: center;
 
-                ion-img {
+                img.fill-img {
                     width: 100px;
                     height: 100px;
                     margin: 16px 0;
@@ -169,4 +169,11 @@ import 'swiper/css';
             }
         }
     }
-}</style>
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+}
+</style>

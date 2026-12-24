@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { IonText, IonInput, IonImg, IonItem, IonButton, IonIcon, IonGrid, IonRow, IonCol } from '@ionic/vue';
+import { IonText, IonInput, IonItem, IonButton, IonIcon, IonGrid, IonRow, IonCol } from '@ionic/vue';
 import { chevronBackOutline } from 'ionicons/icons';
 </script>
 
@@ -18,8 +18,8 @@ import { chevronBackOutline } from 'ionicons/icons';
                         </ion-row>
                         <ion-row>
                             <ion-col size="12">
-                                <ion-img src="https://cdn-icons-png.flaticon.com/512/5968/5968331.png" class="logo"
-                                    alt="Company Logo"></ion-img>
+                                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968331.png" class="logo fill-img"
+                                    alt="Company Logo" loading="lazy" decoding="async" />
                             </ion-col>
                         </ion-row>
                         <ion-row>
@@ -71,20 +71,20 @@ import { chevronBackOutline } from 'ionicons/icons';
                             </ion-col>
                             <ion-col size="4" class="social ion-text-center ion-margin-vertical">
                                 <ion-button fill="solid" color="dark">
-                                    <ion-img class="social"
-                                        src="https://cdn.iconscout.com/icon/free/png-128/google-1772223-1507807.png"></ion-img>
+                                    <img class="social fill-img"
+                                        src="https://cdn.iconscout.com/icon/free/png-128/google-1772223-1507807.png" alt="" loading="lazy" decoding="async" />
                                 </ion-button>
                             </ion-col>
                             <ion-col size="4" class="social ion-text-center ion-margin-vertical">
                                 <ion-button fill="solid" color="dark">
-                                    <ion-img
-                                        src="https://cdn.iconscout.com/icon/free/png-256/facebook-263-721950.png"></ion-img>
+                                    <img class="fill-img"
+                                        src="https://cdn.iconscout.com/icon/free/png-256/facebook-263-721950.png" alt="" loading="lazy" decoding="async" />
                                 </ion-button>
                             </ion-col>
                             <ion-col size="4" class="social ion-text-center ion-margin-vertical">
                                 <ion-button fill="solid" color="dark">
-                                    <ion-img
-                                        src="https://cdn.iconscout.com/icon/free/png-256/twitter-2038532-1718517.png"></ion-img>
+                                    <img class="fill-img"
+                                        src="https://cdn.iconscout.com/icon/free/png-256/twitter-2038532-1718517.png" alt="" loading="lazy" decoding="async" />
                                 </ion-button>
                             </ion-col>
                         </ion-row>
@@ -175,9 +175,15 @@ import { chevronBackOutline } from 'ionicons/icons';
             background: var(--ion-color-light) !important;
         }
 
-        ion-img {
+        img.fill-img {
             height: 26px;
         }
     }
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>

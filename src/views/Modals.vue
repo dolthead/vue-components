@@ -28,7 +28,7 @@ const openModal = async (name: string) => {
     <ion-content>
 
       <ion-list>
-        <ion-item v-for="section in sections" :detail="true" @click="openModal(section)" button>
+        <ion-item v-for="section in sections" :key="section" :detail="true" @click="openModal(section)" button>
           <ion-label>{{ section }}</ion-label>
           <copy-button :path="`modals/${section.replaceAll(' ', '')}`"></copy-button>
         </ion-item>

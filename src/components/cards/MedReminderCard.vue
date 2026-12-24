@@ -40,10 +40,10 @@ ion-card.card {
     justify-content: center;
     text-align: center;
     --background: linear-gradient(
-        rgb(0 0 0 / 5%) 100%,
+        rgb(0 0 0 / 30%) 100%,
         rgb(255 255 255 / 0%) 100%
       ),
-      url(https://img.freepik.com/free-photo/3d-render-realistic-medical-stethoscope-color-background_460848-10697.jpg?t=st=1669809833~exp=1669810433~hmac=2fa288a…);
+      url(/assets/images/stethoscope.jpg);
     background-position: top;
     background-size: cover;
     height: 250px;
@@ -76,18 +76,6 @@ ion-card.card {
       letter-spacing: 1px;
       margin: 0 0px 26px;
     }
-  }
-
-  ion-img::part(image) {
-    border-radius: 0px;
-  }
-  ion-img {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 180px;
-    max-height: 180px;
-    object-fit: cover;
-    // object-position: left;
   }
 
   ion-item {

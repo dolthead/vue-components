@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { IonBackButton, IonPage, IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonButton, IonImg, IonIcon, IonBadge, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonLabel, IonText, IonAvatar, IonSelect, IonSelectOption, IonItem } from '@ionic/vue';
+import { IonBackButton, IonPage, IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonButton, IonIcon, IonBadge, IonGrid, IonRow, IonCol, IonCard, IonCardHeader, IonCardContent, IonLabel, IonText, IonAvatar, IonSelect, IonSelectOption, IonItem } from '@ionic/vue';
 import { notifications, cafe, bagHandle, musicalNotes, chevronForwardCircleOutline } from 'ionicons/icons';
 import { Swiper, SwiperSlide } from 'swiper/vue';
 import 'swiper/css';
@@ -17,7 +17,7 @@ import 'swiper/css';
             <ion-toolbar>
                 <ion-buttons slot="start">
                     <ion-button color="primary">
-                        <ion-img class="logo" src="../../assets/icon/logo.png"></ion-img><span>Fastfin</span>
+                        <img class="logo fill-img" src="/assets/icon/logo.png" alt="" loading="lazy" decoding="async" /><span>Fastfin</span>
                     </ion-button>
                 </ion-buttons>
                 <ion-title class="ion-text-center ion-hide">Title</ion-title>
@@ -48,7 +48,7 @@ import 'swiper/css';
                                 <swiper-slide>
                                     <ion-card class="card">
                                         <ion-card-header>
-                                            <ion-img src="../../assets/icon/visa.png"></ion-img>
+                                            <img class="fill-img" src="/assets/icon/visa.png" alt="" loading="lazy" decoding="async" />
                                         </ion-card-header>
                                         <ion-card-content>
 
@@ -72,8 +72,8 @@ import 'swiper/css';
                                 <swiper-slide>
                                     <ion-card class="card">
                                         <ion-card-header>
-                                            <ion-img
-                                                src="https://www.freepnglogos.com/uploads/mastercard-png/mastercard-logo-mastercard-logo-png-vector-download-19.png"></ion-img>
+                                            <img class="fill-img"
+                                                src="https://www.freepnglogos.com/uploads/mastercard-png/mastercard-logo-mastercard-logo-png-vector-download-19.png" alt="" loading="lazy" decoding="async" />
                                         </ion-card-header>
                                         <ion-card-content>
 
@@ -97,7 +97,7 @@ import 'swiper/css';
                                 <swiper-slide>
                                     <ion-card class="card">
                                         <ion-card-header>
-                                            <ion-img src="../../assets/icon/visa.png"></ion-img>
+                                            <img class="fill-img" src="/assets/icon/visa.png" alt="" loading="lazy" decoding="async" />
                                         </ion-card-header>
                                         <ion-card-content>
 
@@ -395,7 +395,7 @@ ion-content {
                 ion-card-header {
                     padding: 8px 22px 0;
 
-                    ion-img {
+                    img.fill-img {
                         width: 70px;
                     }
                 }
@@ -686,5 +686,11 @@ ion-content {
         z-index: 99999;
     }
 
+}
+
+:where(.fill-img) {
+  display: block;
+  width: 100%;
+  object-fit: contain;
 }
 </style>
